@@ -53,6 +53,7 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 5. The ammeter and voltmeter readings are observed for different loads up to the rated current by closing DPST switch 2.
 6. After tabulating all the readings, the load is brought to its initial position.
 7. The motor is switched off using DPST switch 1 after bringing all the rheostats to their initial positions.
+<img width="728" height="699" alt="Screenshot 2026-12-10 at 10 56 37 PM" src="https://github.com/user-attachments/assets/1537263f-3c00-475a-8d83-0a54ddc58f36" />
 
 ## CIRCUIT DIAGRAM
 
